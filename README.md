@@ -1,14 +1,45 @@
+<div align="center">
+
 # Equilíbrium
 
+**Um jogo de Árvores AVL em que a árvore nunca se rebalanceia sozinha. Quem corrige é você.**
+
+[![Jogar agora](https://img.shields.io/badge/▶_Jogar_agora-no_navegador-22c55e?style=for-the-badge)](https://pedrodereky.github.io/equilibrium-maker/)
+
 [![CI](https://github.com/pedrodereky/equilibrium-maker/actions/workflows/ci.yml/badge.svg)](https://github.com/pedrodereky/equilibrium-maker/actions/workflows/ci.yml)
+[![Demo](https://github.com/pedrodereky/equilibrium-maker/actions/workflows/pages.yml/badge.svg)](https://github.com/pedrodereky/equilibrium-maker/actions/workflows/pages.yml)
+![52 testes](https://img.shields.io/badge/testes-52_passando-22c55e)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=black)
+![Idioma](https://img.shields.io/badge/idioma-pt--BR-009c3b)
 
-Jogo educativo web sobre **Árvores AVL**, para a disciplina de Estruturas de Dados II
-(Ciência da Computação). Interface inteiramente em português do Brasil.
+<img src="docs/img/jogada.gif" alt="Partida do Equilíbrium: as chaves entram na árvore, o nó 25 fica com FB −2 e o jogador aplica a rotação simples à esquerda" width="860">
 
-No VisuAlgo o aluno digita uma chave, clica em "Inserir" e assiste: o rebalanceamento
-acontece sozinho. Aqui é o contrário — **o jogo nunca rebalanceia sozinho**. A cada
-desbalanceamento o jogador precisa identificar o nó crítico e escolher a rotação correta.
-Errar demais faz a estrutura degenerar em lista encadeada (busca O(n)) e a partida acaba.
+</div>
+
+Nos visualizadores de AVL (como o VisuAlgo), você digita uma chave, clica em "Inserir" e
+só **assiste** a árvore se rebalancear. O Equilíbrium faz o contrário: a cada desbalanceamento
+**você** precisa achar o nó crítico e escolher a rotação certa (LL, RR, LR ou RL). Errou demais?
+A estrutura degenera em lista encadeada, a busca vira O(n) e a partida acaba.
+
+Feito para a disciplina de Estruturas de Dados II (Ciência da Computação), mas serve para
+qualquer pessoa que esteja estudando para prova, entrevista técnica ou maratona.
+
+### ✨ Destaques
+
+- 🎯 **Aprender fazendo:** você decide cada rotação. Nada acontece sozinho.
+- 🧭 **4 fases progressivas:** do tutorial com dicas passo a passo até o modo contra o tempo.
+- 🌳 **AVL × BST lado a lado:** a mesma sequência numa BST comum mostra por que o balanceamento importa.
+- 💡 **Explicação a cada jogada:** fator de balanceamento, altura e o motivo de cada caso.
+- ⌨️ **Atalhos de teclado** (1 a 4 para as rotações, `M` para o som) e efeitos sonoros sintetizados.
+- 🧪 **Lógica 100% testada:** a AVL é feita de funções puras e imutáveis, com 52 testes no Vitest.
+- 🔒 **Sem login e sem backend:** progresso e recordes ficam no `localStorage`.
+
+|                       Menu                        |                                      Partida                                      |
+| :-----------------------------------------------: | :-------------------------------------------------------------------------------: |
+| ![Menu inicial do Equilíbrium](docs/img/menu.png) | ![Fase 1 com o nó crítico 25 destacado e a dica passo a passo](docs/img/jogo.png) |
+
+> Gostou? Deixe uma ⭐ no repositório. Isso ajuda outras pessoas estudando AVL a encontrarem o jogo.
 
 ## Como rodar
 
@@ -19,6 +50,10 @@ npm run test     # 52 testes da lógica da AVL e das regras do jogo (Vitest)
 npm run build    # build de produção
 npm run lint     # ESLint
 ```
+
+A demo é publicada no GitHub Pages pelo workflow [`pages.yml`](.github/workflows/pages.yml) a
+cada push na `main`. Com `GITHUB_PAGES_BASE=/equilibrium-maker`, o build gera páginas estáticas
+pré-renderizadas com esse prefixo. Sem a variável, o build continua igual ao do Lovable.
 
 ## Estrutura
 
