@@ -12,6 +12,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=black)
 ![Idioma](https://img.shields.io/badge/idioma-pt--BR-009c3b)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-yellow)](LICENSE)
 
 <img src="docs/img/jogada.gif" alt="Partida do Equilíbrium: as chaves entram na árvore, o nó 25 fica com FB −2 e o jogador aplica a rotação simples à esquerda" width="860">
 
@@ -98,6 +99,11 @@ liga e desliga o som, pelo clique ou pelo atalho `M`.
 ## Fora do escopo desta versão
 
 Remoção de nós, Árvore Rubro-Negra, Árvore B, login e ranking online.
+
+## Licença
+
+[MIT](LICENSE): use, estude, modifique e redistribua à vontade, inclusive em aulas e
+materiais didáticos, desde que mantenha o aviso de copyright.
 
 ---
 
