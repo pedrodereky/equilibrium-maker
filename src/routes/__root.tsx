@@ -87,15 +87,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content: "Aqui a árvore nunca se rebalanceia sozinha. Quem corrige é você.",
       },
       { property: "og:type", content: "website" },
+      {
+        property: "og:image",
+        content: "https://pedrodereky.github.io/equilibrium-maker/og-image.png",
+      },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: `${import.meta.env.BASE_URL}favicon.ico`, type: "image/x-icon" },
     ],
   }),
   shellComponent: RootShell,
