@@ -54,7 +54,7 @@ npm run lint     # ESLint
 
 A demo é publicada no GitHub Pages pelo workflow [`pages.yml`](.github/workflows/pages.yml) a
 cada push na `main`. Com `GITHUB_PAGES_BASE=/equilibrium-maker`, o build gera páginas estáticas
-pré-renderizadas com esse prefixo. Sem a variável, o build continua igual ao do Lovable.
+pré-renderizadas com esse prefixo. Sem a variável, sai o build normal com servidor (SSR).
 
 ## Estrutura
 
@@ -104,8 +104,3 @@ Remoção de nós, Árvore Rubro-Negra, Árvore B, login e ranking online.
 
 [MIT](LICENSE): use, estude, modifique e redistribua à vontade, inclusive em aulas e
 materiais didáticos, desde que mantenha o aviso de copyright.
-
----
-
-This project was built with [Lovable](https://lovable.dev). Continue developing it in the
-[Lovable editor](https://lovable.dev/projects/1a537bb1-f1ba-4db4-8c43-0c0d0461cc8c).
